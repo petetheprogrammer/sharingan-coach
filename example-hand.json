@@ -1,0 +1,55 @@
+{
+  "hand_id": "synthetic-preflop",
+  "small_blind": 50,
+  "big_blind": 100,
+  "button_seat": 3,
+  "hero_seat": 0,
+  "hole_cards": [
+    "As",
+    "Ah"
+  ],
+  "board": [],
+  "players": [
+    {
+      "seat": 0,
+      "stack_start": 10000
+    },
+    {
+      "seat": 1,
+      "stack_start": 10000
+    },
+    {
+      "seat": 2,
+      "stack_start": 10000
+    },
+    {
+      "seat": 3,
+      "stack_start": 10000
+    },
+    {
+      "seat": 4,
+      "stack_start": 10000
+    },
+    {
+      "seat": 5,
+      "stack_start": 10000
+    }
+  ],
+  "history": [
+    {
+      "seat": 4,
+      "type": "post_sb",
+      "to": 50
+    },
+    {
+      "seat": 5,
+      "type": "post_bb",
+      "to": 100
+    }
+  ],
+  "options": {
+    "sample": false,
+    "search": false,
+    "include_probs": true
+  }
+}
